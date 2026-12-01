@@ -2,6 +2,8 @@
 layout: post
 title: "🦙 Introducing RapiTapir: Type-Safe HTTP APIs for Ruby"
 date: 2025-08-11
+description: "RapiTapir brings Tapir-style, declarative, type-safe APIs to Ruby with a clean DSL, automatic OpenAPI docs, a TypeScript client, and a one-command scaffold from an OpenAPI spec."
+tags: [ruby, api, tapir, openapi]
 ---
 
 TL;DR: RapiTapir brings Tapir-style, declarative, type-safe APIs to Ruby with a clean DSL, automatic OpenAPI docs, a TypeScript client, and a new one-command scaffold from an OpenAPI spec.
@@ -176,7 +178,7 @@ gem 'rapitapir'
 Check out the examples and docs:
 
 - Examples: [https://github.com/riccardomerolla/rapitapir/tree/main/examples](https://github.com/riccardomerolla/rapitapir/tree/main/examples)
-- Docs: [https://riccardomerolla.github.io/rapitapir](https://riccardomerolla.github.io/rapitapir)
+- Docs: [https://github.com/riccardomerolla/rapitapir](https://github.com/riccardomerolla/rapitapir)
 
 ## What's Next?
 

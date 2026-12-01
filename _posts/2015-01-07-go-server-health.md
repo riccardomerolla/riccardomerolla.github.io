@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Go Server Health
-description: "Go Lang script for check server health"
+description: "A first Go project: a command-line application that checks server health on a Linux machine."
 headline: "GO LANG!!!"
 categories: personal
 tags:
@@ -11,10 +11,6 @@ tags:
   - server
   - health
   - linux
-image:
-  feature: "website-speed.jpg"
-  credit: spreadeffect.com
-  creditlink: "http://www.spreadeffect.com/blog/improve-website-speed/"
 comments: false
 mathjax: null
 featured: true

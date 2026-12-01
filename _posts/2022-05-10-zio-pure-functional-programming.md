@@ -3,6 +3,7 @@ layout: post
 title: "ZIO – Pure Functional Programming"
 date: 2022-05-10
 categories: [Scala, Functional Programming, ZIO]
+tags: [scala, zio, functional-programming]
 description: "Exploring performance improvements and pure functional programming with ZIO, fibers, and composable effects in Scala."
 ---
 

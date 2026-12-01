@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "Introducing llm4ts: an Effect-TS library for LLM agent workflows"
+description: "llm4ts is an MIT, Effect-native TypeScript library that treats HTTP LLM providers and CLI coding agents as one typed effect, so you stop rewriting retries, parsing, cost tracking, and cancellation on every project."
+tags: [typescript, effect, llm, agents]
 ---
 
 I kept writing the same two hundred lines.

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: " en-US" }}">
+<html lang="{{ site.lang | default: 'en-US' }}">
 
 <head>
 
@@ -8,12 +8,12 @@
     {% include google-analytics.html %}
   {% endif %}
 
-  <!-- Jekyll SEO plugin -->
+  <!-- Jekyll SEO plugin (includes the document title) -->
   {% seo %}
+  {% feed_meta %}
 
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta charset="utf-8">
-  <title>{{ site.title }}</title>
 
   <!-- TailwindCSS and Inter Font-->
   <link rel="stylesheet" href="{{site.baseurl}}/assets/css/main.css">

@@ -1,16 +1,25 @@
-# change the followings to match your Github username and repo name
-baseurl: "/" # the name of your github repo
+# User site (https://riccardomerolla.github.io) is served from the domain root.
+baseurl: ""
 url: "https://riccardomerolla.github.io" # the url of your github pages
 
 # site information used in page title, meta data etc.
 title: "riccardo.log"
-description: A Github Pages (Jekyll) template based on TailwindCSS
+description: "Personal notes by Riccardo Merolla, Fractional CTO. Software craft, functional programming, Scala, ZIO, and LLM tooling."
+lang: en-US
+
+# Site-wide image. `logo` is the JSON-LD publisher logo. The default `image`
+# is what jekyll-seo-tag uses for og:image / twitter:image (summary_large_image).
+logo: /assets/img/ricky-ghibli.jpg
 
 # color theme for links
 theme-color: indigo # indigo|yellow|pink|green|stone|
 
 # homepage information
-author: Riccardo Merolla
+# Keep `name` so the home layout can still print the author. `twitter` is the
+# handle jekyll-seo-tag uses for twitter:creator (a bare string is treated as a handle).
+author:
+  name: Riccardo Merolla
+  twitter: rickydjit
 author-bio: "ricky's brain log"  # change to false to hide
 author-image: ricky-ghibli.jpg  # file must be in the /assets/img/ folder
 
@@ -25,8 +34,12 @@ nav-menu:
 - text: Blog
   permalink: blog
 
-# use false to turn off any social media links
-twitter: https://twitter.com/rickydjit
+# jekyll-seo-tag reads twitter.username for twitter:site and twitter.card for the card type.
+# twitter.url is only the social icon (see _includes/social-media.html).
+twitter:
+  username: rickydjit
+  card: summary_large_image
+  url: https://x.com/rickydjit
 facebook: https://facebook.com/riccardo.merolla
 instagram: https://instagram.com/rickydjit
 github: https://github.com/riccardomerolla
@@ -39,9 +52,17 @@ email: false
 footer-msg: "Powered by Github Pages and Jekyll. Theme by Riccardo Merolla."
 footer-msg-link: https://github.com/riccardomerolla/riccardomerolla.github.io
 
-# google analytics
-google-analytics: G-1111111111
+# google analytics — false omits the snippet entirely
+google-analytics: false
 
-# jekyll plugins - no need to change
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/img/ricky-ghibli.jpg
+
+# GitHub Pages whitelisted plugins
 plugins:
-    - jekyll-seo-tag
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
